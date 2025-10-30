@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(168, 147, 121);
+}
+
+.my_project {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+       animation: fadeIn 1.2s ease-in-out;
+       animation: fadeIn 1.2s ease-in-out, float 5s ease-in-out infinite;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: burlywood;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+      transition: all 0.3s ease
+}
+
+button:hover {
+    background-color: peru;
+    button:hover {
+    background-color: peru;
+    transform: scale(1.05); /* 👈 small grow effect */
+}
+}
+
+p {
+    margin-top: 10px;
+}
+
+a {
+    color: purple;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.circle-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.circle {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: conic-gradient(
+    #00e0ff,
+    #0072ff,
+    #00e0ff,
+    #0072ff
+  );
+  animation: animateBlink 3s linear infinite;
+  filter: blur(1px);
+  z-index: 0;
+}
+
+
+.circle::after {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  background: bisque; 
+  border-radius: 50%;
+}
+
+
+@keyframes animateBlink {
+  0% {
+    background: rgb(154, 125, 182);
+  }
+  25% {
+    background:  rgb(53, 41, 41);
+  }
+}
+
+
+.my_project {
+  position: relative;
+  z-index: 1;
+}
